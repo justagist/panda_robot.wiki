@@ -1,5 +1,5 @@
 # Overview
-### [Home](Panda-Robot)	 
+### [Panda Robot](Panda-Robot)	 
 
 ### [Installation](Installation)
 
